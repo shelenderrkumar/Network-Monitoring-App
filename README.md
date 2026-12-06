@@ -36,8 +36,9 @@ computed from [`bench/results/time_to_block.csv`](bench/results/time_to_block.cs
 
 ![Time to block per mode](docs/figures/time_to_block.svg)
 
-**Paper:** [*Blocking the First Connection: Where the Time Goes in DPI-Guided XDP
-Enforcement*](paper/main.pdf) (preprint; LaTeX source and figure scripts in [`paper/`](paper/)).
+**Paper (internal draft):** [*Blocking the First Connection: Where the Time Goes in DPI-Guided XDP
+Enforcement*](paper/main.pdf), a draft for internal review, not a published preprint
+(LaTeX source and figure scripts in [`paper/`](paper/)).
 
 ## How it works
 
